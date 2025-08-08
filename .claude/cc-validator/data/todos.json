@@ -1,46 +1,106 @@
 {
-  "timestamp": 1754662513.2778034,
+  "timestamp": 1754663354.0970817,
   "todos": {
     "todos": [
       {
-        "content": "Setup project dependencies (pydantic, typing-extensions, pytest)",
+        "content": "Research Cyberpunk 2077 weapon mechanics for authentic implementation",
         "status": "completed",
-        "id": "setup-deps"
+        "id": "research"
       },
       {
-        "content": "Create engine directory structure and __init__.py file",
+        "content": "Create git branch using gh issue develop for combat system",
         "status": "completed",
-        "id": "create-structure"
+        "id": "setup-branch"
       },
       {
-        "content": "Implement EventBus with Event base class and publish/subscribe pattern",
+        "content": "Create combat/ directory structure with __init__.py, combat_engine.py, weapons.py, enemy.py, effects.py",
         "status": "completed",
-        "id": "implement-event-bus"
+        "id": "setup-structure"
       },
       {
-        "content": "Implement StateManager with GameState enum and transition validation",
+        "content": "Create foundation enums: WeaponType, EffectType, CombatState, ActionType",
         "status": "completed",
-        "id": "implement-state-manager"
+        "id": "foundation-enums"
       },
       {
-        "content": "Implement GameEngine with main loop and module coordination",
+        "content": "Create core models: CombatParticipant, CombatAction, DamageResult",
         "status": "completed",
-        "id": "implement-game-engine"
+        "id": "foundation-models"
       },
       {
-        "content": "Update main.py to use GameEngine instead of hello world",
+        "content": "Implement WeaponBase abstract class and concrete weapon implementations",
         "status": "completed",
-        "id": "integrate-main-py"
+        "id": "weapons-base"
       },
       {
-        "content": "Run uvx ruff, uvx black, and uvx mypy for code quality",
+        "content": "Create weapon catalog with 15-20 authentic CP2077 weapons",
         "status": "completed",
-        "id": "run-quality-checks"
+        "id": "weapons-catalog"
       },
       {
-        "content": "Test basic game loop execution and verify all imports work",
+        "content": "Implement damage calculation engine with stat integration and critical hits",
         "status": "completed",
-        "id": "test-integration"
+        "id": "damage-calculator"
+      },
+      {
+        "content": "Create StatusEffect base class and concrete effects (Bleed, Burn, Stun, Hack)",
+        "status": "completed",
+        "id": "status-effects-base"
+      },
+      {
+        "content": "Implement EffectManager for applying/tracking/updating effects",
+        "status": "completed",
+        "id": "effect-manager"
+      },
+      {
+        "content": "Implement CombatEngine class with turn management and initiative system",
+        "status": "completed",
+        "id": "combat-engine-core"
+      },
+      {
+        "content": "Create action resolution pipeline: validate \u2192 calculate \u2192 apply \u2192 update effects",
+        "status": "completed",
+        "id": "action-pipeline"
+      },
+      {
+        "content": "Create EnemyBase abstract class and concrete AI types (Aggressive, Defensive, Tactical, Support)",
+        "status": "completed",
+        "id": "enemy-ai-base"
+      },
+      {
+        "content": "Implement AI decision trees and target prioritization logic",
+        "status": "completed",
+        "id": "ai-decision-trees"
+      },
+      {
+        "content": "Create Character-to-CombatParticipant adapter pattern",
+        "status": "completed",
+        "id": "character-integration"
+      },
+      {
+        "content": "Integrate cyberware bonuses into combat damage calculations",
+        "status": "completed",
+        "id": "cyberware-integration"
+      },
+      {
+        "content": "Implement health/stamina synchronization with Character resources",
+        "status": "completed",
+        "id": "health-sync"
+      },
+      {
+        "content": "Create integration test suite with Character system",
+        "status": "pending",
+        "id": "testing-integration"
+      },
+      {
+        "content": "Handle edge cases: zero damage, status effect conflicts, simultaneous death",
+        "status": "pending",
+        "id": "edge-cases"
+      },
+      {
+        "content": "Profile performance and ensure <500ms combat resolution",
+        "status": "pending",
+        "id": "performance-testing"
       }
     ]
   }
