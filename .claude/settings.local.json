@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__zen__planner",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|Bash|MultiEdit|Update|TodoWrite",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uvx cc-validator",
+            "timeout": 15000
+          }
+        ]
+      }
+    ]
+  }
+}

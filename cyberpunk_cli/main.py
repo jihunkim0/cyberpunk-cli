@@ -1,5 +1,9 @@
+from cyberpunk_cli.engine import GameEngine
+
+
 def main():
-    print("Hello from cyberpunk-cli!")
+    engine = GameEngine()
+    engine.run()
 
 
 if __name__ == "__main__":
