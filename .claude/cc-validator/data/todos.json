@@ -1,106 +1,96 @@
 {
-  "timestamp": 1754663354.0970817,
+  "timestamp": 1754663996.3376586,
   "todos": {
     "todos": [
       {
-        "content": "Research Cyberpunk 2077 weapon mechanics for authentic implementation",
+        "content": "Check existing GitHub issues for conflicts",
         "status": "completed",
-        "id": "research"
+        "id": "1"
       },
       {
-        "content": "Create git branch using gh issue develop for combat system",
+        "content": "Create atomic GitHub issue: Project Setup & Foundation",
         "status": "completed",
-        "id": "setup-branch"
+        "id": "2"
       },
       {
-        "content": "Create combat/ directory structure with __init__.py, combat_engine.py, weapons.py, enemy.py, effects.py",
+        "content": "Create atomic GitHub issue: Core Data Models & RAM System",
         "status": "completed",
-        "id": "setup-structure"
+        "id": "3"
       },
       {
-        "content": "Create foundation enums: WeaponType, EffectType, CombatState, ActionType",
+        "content": "Create atomic GitHub issue: Quickhack System Implementation",
         "status": "completed",
-        "id": "foundation-enums"
+        "id": "4"
       },
       {
-        "content": "Create core models: CombatParticipant, CombatAction, DamageResult",
+        "content": "Create atomic GitHub issue: Interactive Systems & Minigames",
         "status": "completed",
-        "id": "foundation-models"
+        "id": "5"
       },
       {
-        "content": "Implement WeaponBase abstract class and concrete weapon implementations",
+        "content": "Create atomic GitHub issue: NetrunnerEngine & Integration",
         "status": "completed",
-        "id": "weapons-base"
+        "id": "6"
       },
       {
-        "content": "Create weapon catalog with 15-20 authentic CP2077 weapons",
+        "content": "Create atomic GitHub issue: Testing & Validation",
         "status": "completed",
-        "id": "weapons-catalog"
+        "id": "7"
       },
       {
-        "content": "Implement damage calculation engine with stat integration and critical hits",
+        "content": "Create feature branch using gh issue develop --checkout",
         "status": "completed",
-        "id": "damage-calculator"
+        "id": "8"
       },
       {
-        "content": "Create StatusEffect base class and concrete effects (Bleed, Burn, Stun, Hack)",
+        "content": "Create cyberpunk_cli/hacking/ directory structure",
         "status": "completed",
-        "id": "status-effects-base"
+        "id": "9"
       },
       {
-        "content": "Implement EffectManager for applying/tracking/updating effects",
+        "content": "Create __init__.py in hacking directory",
         "status": "completed",
-        "id": "effect-manager"
+        "id": "10"
       },
       {
-        "content": "Implement CombatEngine class with turn management and initiative system",
+        "content": "Research character stats integration (Intelligence, hacking skills)",
         "status": "completed",
-        "id": "combat-engine-core"
+        "id": "11"
       },
       {
-        "content": "Create action resolution pipeline: validate \u2192 calculate \u2192 apply \u2192 update effects",
+        "content": "Implement RAM management system",
         "status": "completed",
-        "id": "action-pipeline"
+        "id": "12"
       },
       {
-        "content": "Create EnemyBase abstract class and concrete AI types (Aggressive, Defensive, Tactical, Support)",
+        "content": "Create base quickhack models and enums in quickhacks.py",
         "status": "completed",
-        "id": "enemy-ai-base"
+        "id": "13"
       },
       {
-        "content": "Implement AI decision trees and target prioritization logic",
+        "content": "Implement ICE/security data models in ice.py",
         "status": "completed",
-        "id": "ai-decision-trees"
+        "id": "14"
       },
       {
-        "content": "Create Character-to-CombatParticipant adapter pattern",
+        "content": "Create NetrunnerEngine class in netrunner.py",
         "status": "completed",
-        "id": "character-integration"
+        "id": "15"
       },
       {
-        "content": "Integrate cyberware bonuses into combat damage calculations",
+        "content": "Implement breach protocol minigame in breach.py",
         "status": "completed",
-        "id": "cyberware-integration"
+        "id": "16"
       },
       {
-        "content": "Implement health/stamina synchronization with Character resources",
+        "content": "Run code quality checks (uvx ruff, uvx black, uvx mypy)",
         "status": "completed",
-        "id": "health-sync"
+        "id": "17"
       },
       {
-        "content": "Create integration test suite with Character system",
-        "status": "pending",
-        "id": "testing-integration"
-      },
-      {
-        "content": "Handle edge cases: zero damage, status effect conflicts, simultaneous death",
-        "status": "pending",
-        "id": "edge-cases"
-      },
-      {
-        "content": "Profile performance and ensure <500ms combat resolution",
-        "status": "pending",
-        "id": "performance-testing"
+        "content": "Write comprehensive unit tests",
+        "status": "in_progress",
+        "id": "18"
       }
     ]
   }

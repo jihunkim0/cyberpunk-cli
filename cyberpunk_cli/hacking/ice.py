@@ -44,9 +44,9 @@ class ICENode(BaseModel):
     trace_progress: float = Field(default=0.0, ge=0.0, le=100.0)
 
     def __init__(self, **data):
-        super().__init__(**data)
         if "max_health" not in data:
-            self.max_health = self.health
+            data["max_health"] = data.get("health", 50)
+        super().__init__(**data)
 
     def take_damage(self, damage: int) -> bool:
         self.health = max(0, self.health - damage)
